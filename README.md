@@ -23,7 +23,7 @@ UD02. Entornos de desarrollo. Curso 2026-2027.
 
 ## Presentaciones
 
-- Presentación PDF ([tema claro](presentaciones/ud02-entornos-desarrollo-claro.pdf), [tema oscuro](presentaciones/ud02-entornos-desarrollo-oscuro.pdf))
+- Presentación PDF ([tema claro](presentaciones/UD02-claro.pdf), [tema oscuro](presentaciones/UD02-oscuro.pdf))
 
 ## Resultados de Aprendizaje y Criterios de Evaluación
 
