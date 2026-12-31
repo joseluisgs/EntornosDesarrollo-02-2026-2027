@@ -1,7 +1,7 @@
 - [2. Instalación de herramientas fundamentales para el curso](#2-instalación-de-herramientas-fundamentales-para-el-curso)
   - [2.1. Kits de desarrollo](#21-kits-de-desarrollo)
     - [2.1.1. Instalación de JDK 25 (Java Development Kit)](#211-instalación-de-jdk-25-java-development-kit)
-    - [2.1.2. Instalación de .NET 10 (SDK/runtime)](#212-instalación-de-net-10-sdkruntime)
+    - [2.1.2. Instalación de .NET 11 (SDK/runtime)](#212-instalación-de-net-11-sdkruntime)
   - [2.2. Instalación de entornos integrados de desarrollo (IDE)](#22-instalación-de-entornos-integrados-de-desarrollo-ide)
     - [2.2.1. Instalación de JetBrains Rider (JetBrains)](#221-instalación-de-jetbrains-rider-jetbrains)
     - [2.2.2. Instalación de IntelliJ IDEA (JetBrains)](#222-instalación-de-intellij-idea-jetbrains)
@@ -29,7 +29,7 @@ En el Punto 01 vimos qué es un IDE y sus componentes principales. Ahora veremos
 **Objetivos de aprendizaje:**
 
 - Instalar JDK 25 y verificar su funcionamiento
-- Instalar .NET 10 SDK y configurar el entorno
+- Instalar .NET 11 SDK y configurar el entorno
 - Instalar y configurar JetBrains Rider, IntelliJ IDEA y VS Code
 - Instalar Git y GitKraken
 - Crear soluciones y proyectos en C# con dotnet CLI
@@ -71,7 +71,7 @@ javadoc *.java          # Generar documentación
 | **SDKMAN!** (Linux/Mac) | Gestiona versiones múltiples | Solo terminal |
 | **Chocolatey/winget** (Windows) | Fácil actualización | Gestor adicional |
 
-### 2.1.2. Instalación de .NET 10 (SDK/runtime)
+### 2.1.2. Instalación de .NET 11 (SDK/runtime)
 
 La instalación de este SDK es un requisito fundamental para el desarrollo de proyectos en el ecosistema **.NET** (C#, F#). Este SDK es especialmente relevante para **JetBrains Rider**, ya que es el IDE que se centra en el desarrollo de soluciones .NET.
 
@@ -86,8 +86,8 @@ dotnet test                          # Ejecutar pruebas
 > 📝 **Dato importante:** El SDK incluye el Runtime, así que con instalar el SDK tienes todo lo necesario para desarrollar y ejecutar.
 
 **Versiones de .NET:**
-- **.NET 10:** LTS (soportado hasta noviembre 2028)
-- **.NET 11:** Preview (2026)
+- **.NET 11:** STS, publicado en noviembre de 2026 y soportado hasta noviembre de 2028. Es la versión que usamos en el curso.
+- **.NET 10:** LTS, publicado en noviembre de 2025 y soportado hasta noviembre de 2028. Es la alternativa si un proyecto necesita soporte más largo.
 
 ## 2.2. Instalación de entornos integrados de desarrollo (IDE)
 
@@ -348,7 +348,7 @@ Una vez instaladas las herramientas, necesitas saber cómo crear la estructura d
 
 ### Estructura de una solución
 
-Una **solución** (*solution*) agrupa uno o más proyectos relacionados. En .NET 10, el formato por defecto es `.slnx` (basado en XML):
+Una **solución** (*solution*) agrupa uno o más proyectos relacionados. En .NET 10 y versiones posteriores, el formato por defecto es `.slnx` (basado en XML):
 
 ```xml
 <Solution>
@@ -364,11 +364,11 @@ Un **proyecto** se define en un archivo `.csproj`:
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-    <LangVersion>14</LangVersion>
+    <LangVersion>15</LangVersion>
   </PropertyGroup>
 </Project>
 ```
@@ -376,10 +376,10 @@ Un **proyecto** se define en un archivo `.csproj`:
 | Propiedad | Descripción | Valor |
 |-----------|-------------|-------|
 | `OutputType` | Tipo de salida | `Exe` (ejecutable) o `Library` (biblioteca) |
-| `TargetFramework` | Framework objetivo | `net10.0` |
+| `TargetFramework` | Framework objetivo | `net11.0` |
 | `ImplicitUsings` | Usings implícitos | `enable` |
 | `Nullable` | Gestión estricta de nulos | `enable` |
-| `LangVersion` | Versión de C# | `14` para .NET 10 |
+| `LangVersion` | Versión de C# | `15` para .NET 11 |
 
 ### Crear una solución con dotnet CLI
 
@@ -404,7 +404,7 @@ dotnet build
 dotnet run --project MiProyecto
 ```
 
-> 📝 **Nota:** En .NET 10, `dotnet new console` genera código con Top Level Statements. No necesitas `class Program` ni `static void Main()`.
+> 📝 **Nota:** En .NET 11, `dotnet new console` genera código con Top Level Statements. No necesitas `class Program` ni `static void Main()`.
 
 ### Gestión de paquetes NuGet
 
@@ -454,13 +454,13 @@ dotnet restore         # Restaurar paquetes
 dotnet publish -c Release -o ./publish  # Publicar ejecutable
 ```
 
-> 📝 **Nota:** Los archivos compilados se generan en `bin/Debug/net10.0/`. El archivo `.dll` es el ensamblado .NET, y `.exe` es el ejecutable en Windows.
+> 📝 **Nota:** Los archivos compilados se generan en `bin/Debug/net11.0/`. El archivo `.dll` es el ensamblado .NET, y `.exe` es el ejecutable en Windows.
 
 > 💡 **Buenas Prácticas:**
 > - **Instala primero los SDKs (JDK, .NET) antes que los IDEs**: Si instalas el IDE primero, puede no detectar las herramientas y dar errores confusos.
 > - **Usa siempre la Toolbox App de JetBrains**: Centraliza las actualizaciones de Rider e IntelliJ en un solo sitio. Actualizar desde el IDE puede causar problemas de compatibilidad.
 > - **Verifica la instalación con comandos**: Después de instalar, ejecuta `java --version` y `dotnet --version` en la terminal para confirmar que todo funciona.
-> - **No instales versiones Preview en producción**: Usa siempre las versiones LTS (como .NET 10) para el desarrollo estable del curso.
+> - **No instales versiones Preview en producción**: En el curso usamos **.NET 11**, que ya está publicado. Si un proyecto necesita soporte a más largo plazo, **.NET 10** es la opción LTS.
 
 > 📌 **Ejemplo real:** Amazon Web Services (AWS) recomienda a sus desarrolladores configurar un entorno de desarrollo estandarizado con SDKs específicos antes de instalar cualquier IDE. Esto garantiza que todos los miembros del equipo trabajen con las mismas versiones y reduzca problemas de compatibilidad. En empresas como Spotify o Glovo, los scripts de configuración automatizan la instalación de JDK, .NET y Git en nuevas máquinas de desarrollo.
 
@@ -471,7 +471,7 @@ dotnet publish -c Release -o ./publish  # Publicar ejecutable
 | Herramienta | Función | Comando clave |
 |-------------|---------|---------------|
 | **JDK 25** | Desarrollo Java | `javac`, `java` |
-| **.NET 10 SDK** | Desarrollo C# | `dotnet new`, `dotnet run` |
+| **.NET 11 SDK** | Desarrollo C# | `dotnet new`, `dotnet run` |
 | **IntelliJ IDEA** | IDE para Java/Kotlin | Community (gratis) |
 | **JetBrains Rider** | IDE para C#/.NET | Multiplataforma |
 | **VS Code** | Editor extensible | Gratuito, ligero |
