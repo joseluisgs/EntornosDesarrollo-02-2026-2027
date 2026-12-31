@@ -76,7 +76,7 @@ Este cuestionario tipo test consta de 50 preguntas divididas en varias secciones
     a) NetBeans
     b) Oracle JDeveloper
     c) Git
-    d) .NET 10
+    d) .NET 11
 
 ##### III. Anatomía y estructura del IDE
 

@@ -23,7 +23,7 @@
 
 1. Abra Rider → **New Solution** → **Console Application**
 2. Nombre: `HolaMundoRider`
-3. Lenguaje: **C#**, Framework: **.NET 10.0**
+3. Lenguaje: **C#**, Framework: **.NET 11.0**
 4. Escriba en `Program.cs`:
    ```csharp
    Console.WriteLine("¡Hola desde Rider!");
@@ -36,10 +36,10 @@
 #### 2. Generar ejecutable
 
 1. **Build → Build Solution** (`Ctrl+Shift+B`)
-2. Busque el ejecutable en `bin/Debug/net10.0/HolaMundoRider.exe`
+2. Busque el ejecutable en `bin/Debug/net11.0/HolaMundoRider.exe`
 3. Ejecute desde la terminal:
    ```bash
-   cd bin/Debug/net10.0
+   cd bin/Debug/net11.0
    ./HolaMundoRider.exe
    ```
 4. **[CAPTURAR]** El ejecutable funcionando desde terminal

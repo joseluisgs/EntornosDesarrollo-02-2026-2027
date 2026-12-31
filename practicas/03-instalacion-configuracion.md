@@ -9,19 +9,19 @@
 
 > 💡 **Punto de partida:** Un entorno mal instalado es la peor forma de empezar un curso. Hoy montas, de una vez, todas las herramientas.
 
-**Objetivos de aprendizaje:** Instalar y configurar todas las herramientas del curso: kits de desarrollo (.NET 10 SDK, JDK 25), Git, Oh My Posh, y los IDEs JetBrains Rider, IntelliJ IDEA y Visual Studio Code con tema, fuente y ligaduras unificados.
+**Objetivos de aprendizaje:** Instalar y configurar todas las herramientas del curso: kits de desarrollo (.NET 11 SDK, JDK 25), Git, Oh My Posh, y los IDEs JetBrains Rider, IntelliJ IDEA y Visual Studio Code con tema, fuente y ligaduras unificados.
 
 **Requisito de Documentación:** Realizar **capturas de pantalla de cada paso crucial** de instalación y configuración.
 
 
 ### Parte I: instalación de plataformas base
 
-#### 1. Instalación de .NET 10 SDK
+#### 1. Instalación de .NET 11 SDK
 
 El SDK de .NET es fundamental para el desarrollo en C# y es especialmente relevante para **JetBrains Rider**, nuestro IDE principal.
 
 **Pasos a realizar (con captura):**
-1. Descargue e instale el SDK de **.NET 10** desde https://dotnet.microsoft.com/download
+1. Descargue e instale el SDK de **.NET 11** desde https://dotnet.microsoft.com/download
 2. Verifique la instalación ejecutando en la terminal:
    ```bash
    dotnet --version
