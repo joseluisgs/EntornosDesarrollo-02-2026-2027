@@ -22,7 +22,7 @@ El vídeo debe durar entre **10 y 12 minutos**, en **español de España (castel
 
 **3. Qué es un IDE (2 min):** Componentes: editor, compilador, depurador, control de versiones. Diferencia editor vs IDE. Tipos: monolenguaje, políglota, especializado. Ejemplo: Netflix usa IntelliJ.
 
-**4. Herramientas del curso (2 min):** JDK 25 para Java, .NET 10 SDK para C#. Rider como IDE principal, IntelliJ secundario, VS Code como alternativa. Git y GitKraken. Oh My Posh para terminal.
+**4. Herramientas del curso (2 min):** JDK 25 para Java, .NET 11 SDK para C#. Rider como IDE principal, IntelliJ secundario, VS Code como alternativa. Git y GitKraken. Oh My Posh para terminal.
 
 **5. Anatomía del IDE (1,5 min):** JetBrains: Tool Windows, Gutter, Status Bar. VS Code: Activity Bar, Editor, Panel. Filosofía de uniformidad entre IDEs JetBrains.
 
@@ -54,7 +54,7 @@ El vídeo debe durar entre **8 y 10 minutos**, en **español de España (castell
 
 **2. Introducción (1 min):** "¿Por qué Rider y no VS Code o IntelliJ?" Rider combina la potencia de JetBrains con el ecosistema .NET. Multiplataforma: Windows, Linux, macOS.
 
-**3. Instalación (1,5 min):** Toolbox App como gestor. Instalación en Windows, Linux, macOS. Exclusiones de Windows Defender. Verificación de .NET 10 SDK.
+**3. Instalación (1,5 min):** Toolbox App como gestor. Instalación en Windows, Linux, macOS. Exclusiones de Windows Defender. Verificación de .NET 11 SDK.
 
 **4. Anatomía de Rider (2 min):** Solution Explorer, Editor, Gutter, Status Bar. Terminal integrada (Alt+F12). Paleta de comandos (Ctrl+Shift+A). Comparación visual con IntelliJ.
 
@@ -84,15 +84,15 @@ El vídeo debe durar entre **12 y 15 minutos**, en **español de España (castel
 
 **1. Portada:** Título EXACTO "Instala tu Entorno en 15 Minutos", subtítulo "UD02 · Entornos de Desarrollo · 1DAW · IES Luis Vives".
 
-**2. Introducción (1 min):** "En 15 minutos tendrás todo instalado y configurado." Lista de herramientas: .NET 10, JDK 25, Git, Rider, VS Code, Oh My Posh.
+**2. Introducción (1 min):** "En 15 minutos tendrás todo instalado y configurado." Lista de herramientas: .NET 11, JDK 25, Git, Rider, VS Code, Oh My Posh.
 
-**3. .NET 10 SDK (2 min):** Descarga desde dotnet.microsoft.com. Instalación. Verificación: dotnet --version. Solución de problemas comunes.
+**3. .NET 11 SDK (2 min):** Descarga desde dotnet.microsoft.com. Instalación. Verificación: dotnet --version. Solución de problemas comunes.
 
 **4. JDK 25 (2 min):** Descarga desde Adoptium/Oracle. Instalación. Verificación: java --version. Variable de entorno JAVA_HOME.
 
 **5. Git (1,5 min):** Descarga desde git-scm.com. Instalación con opciones por defecto. Verificación: git --version. Configuración inicial: git config --global user.name/email.
 
-**6. JetBrains Rider (2 min):** Toolbox App. Instalación. Exclusiones Windows Defender. Pantalla de bienvenida. Verificar que detecta .NET 10.
+**6. JetBrains Rider (2 min):** Toolbox App. Instalación. Exclusiones Windows Defender. Pantalla de bienvenida. Verificar que detecta .NET 11.
 
 **7. Visual Studio Code (1,5 min):** Descarga. Instalación. Extensiones: C#, Java, ReSharper, GitLens. Configuración: tema, fuente Fira Code, ligaduras.
 
