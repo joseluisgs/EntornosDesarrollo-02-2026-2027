@@ -51,7 +51,7 @@ graph TD
     IDE --> IDE8[IntelliSense/Autocompletado]
 
     HERR --> HERR1[JDK 25 — Java]
-    HERR --> HERR2[.NET 10 SDK — C#]
+    HERR --> HERR2[.NET 11 SDK — C# 15]
     HERR --> HERR3[JetBrains Rider — IDE principal]
     HERR --> HERR4[IntelliJ IDEA — IDE secundario]
     HERR --> HERR5[VS Code — Editor extensible]
@@ -99,7 +99,7 @@ graph TD
 | Herramienta | Función | Comando clave |
 |-------------|---------|---------------|
 | **JDK 25** | Desarrollo Java | `javac`, `java` |
-| **.NET 10** | Desarrollo C# | `dotnet` |
+| **.NET 11** | Desarrollo C# | `dotnet` |
 | **Git** | Control de versiones | `git commit`, `git push` |
 | **GitKraken** | Cliente Git visual | UI gráfica |
 
@@ -135,7 +135,7 @@ graph TD
 
 ### Kits de desarrollo
 - **JDK 25:** Java Development Kit — necesita `JAVA_HOME` y `PATH` configurados
-- **.NET 10 SDK:** Incluye compilador, runtime y CLI (`dotnet`)
+- **.NET 11 SDK:** Incluye compilador, runtime y CLI (`dotnet`)
 
 ### IDEs del curso
 - **JetBrains Rider:** IDE principal, multiplataforma, profesional (.NET, Java)
